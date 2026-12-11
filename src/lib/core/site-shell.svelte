@@ -77,6 +77,14 @@
         target="_blank"
         rel="noopener noreferrer">{nav.source}</a
       >
+      <p class="mt-1">
+        Made by <a
+          href="https://miti99.com"
+          class="rounded text-indigo-600 hover:underline {focusRing}"
+          target="_blank"
+          rel="noopener noreferrer">miti99</a
+        > with ❤️
+      </p>
       <!-- eslint-enable svelte/no-navigation-without-resolve -->
     </div>
   </footer>

@@ -1,4 +1,4 @@
-<!-- Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
+<!-- Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
 <script>
   import { pointsAttr } from '#lib/utils/svg.js';
   import { circleRadius, figureCorners, figureLabel, solidFaces } from './shapes.js';

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+# Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
 # Copies the subject-agnostic core of this site into a sister site.
 #
 #   scripts/sync-core.sh <target-repo> [--dry-run]
@@ -142,7 +142,7 @@ done
 
 # Stamps one synced file with the header, after a shebang, doctype or front
 # matter when it has one. Files with no comment syntax (JSON) are left as is.
-NOTE="Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again."
+NOTE="Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again."
 stamp() {
   local file="$1" line
   case "$file" in

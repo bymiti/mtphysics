@@ -1,4 +1,4 @@
-// Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
 /**
  * The book's three words for what can happen ("chắc chắn", "có thể", "không
  * thể"), shared by the chance questions of grades 2 and 3. The word for an

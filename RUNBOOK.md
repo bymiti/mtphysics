@@ -4,7 +4,7 @@
 
 Production deploys from `main` via GitHub Actions (`.github/workflows/deploy.yml`, synced from ToánTốt).
 
-- Live URL: `https://tiennm99dev.github.io/lile/`
+- Live URL: `https://tiennm99.github.io/lile/`
 - Build: `npm run build` (SvelteKit static), with `SITE_BASE=/lile` in CI
 - Deploy mechanism: `actions/upload-pages-artifact` + `actions/deploy-pages`; versions are pinned in `.github/workflows/deploy.yml`
 - Pages source: GitHub Actions (`build_type=workflow`)
@@ -23,13 +23,13 @@ If the workflow itself is broken, re-run a previous successful deployment from t
 
 ## Syncing the shared core
 
-Shared code (core, routes, scripts, configs, workflows) comes from `tiennm99dev/toantot`:
+Shared code (core, routes, scripts, configs, workflows) comes from `tiennm99/toantot`:
 
 1. Change and commit it in ToánTốt.
 2. From a clean ToánTốt checkout: `scripts/sync-core.sh <path to lile>`.
 3. Here: `npm install`, then lint, format:check, check, test and build; commit with the new `CORE_VERSION`.
 
-Never edit a file carrying the "Synced from tiennm99dev/toantot" header in this repo.
+Never edit a file carrying the "Synced from tiennm99/toantot" header in this repo.
 
 ## Things to NOT do
 

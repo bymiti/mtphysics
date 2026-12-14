@@ -1,4 +1,4 @@
-// Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
 import { gradeSlug, grades, lessonPath, strands } from '#lib/curriculum/index.js';
 
 /**

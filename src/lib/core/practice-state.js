@@ -1,4 +1,4 @@
-// Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
 /**
  * Per-viewer practice progress. The "đã làm" tick is a convenience only, so
  * every storage access is wrapped: private windows, blocked site data or a

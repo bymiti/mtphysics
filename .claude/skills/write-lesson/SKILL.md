@@ -2,7 +2,7 @@
 name: write-lesson
 description: Write every lesson of one curriculum chapter on a KNTT learning site (ToánTốt and its sister sites) - content.vi.js, the interactive widget and exercises - then run the batch checks and commit. Use when assigned a chapter such as "lop-6/<chuong-slug>", or asked to write, fill in or replace the stub lessons of a chapter.
 ---
-<!-- Synced from tiennm99dev/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
+<!-- Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
 
 # Write the lessons of one chapter
 

@@ -1,4 +1,4 @@
-# LíLẽ
+# mtphysics
 
 Read `README.md` before any work: it covers development, deploy, architecture and
 how to add a lesson. To write the lessons of a chapter, use the `write-lesson` skill.

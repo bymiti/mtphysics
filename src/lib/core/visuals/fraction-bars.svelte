@@ -1,4 +1,4 @@
-<!-- Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
+<!-- Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again. -->
 <script>
   import { draggable } from '#lib/actions/draggable.svelte.js';
   import { clamp, colorAt, linear } from './svg-math.js';

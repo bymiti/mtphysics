@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 import adapter from '@sveltejs/adapter-static';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { sveltekit } from '@sveltejs/kit/vite';
@@ -17,7 +17,7 @@ export default defineConfig({
       adapter: adapter(),
       // origin is the live host that url.origin reports while prerendering, so the
       // sitemap names absolute URLs; SITE_ORIGIN overrides it like SITE_BASE does base.
-      paths: { base, origin: process.env.SITE_ORIGIN ?? 'https://tiennm99.github.io' },
+      paths: { base, origin: process.env.SITE_ORIGIN ?? 'https://bymiti.github.io' },
       prerender: {
         // A site with no old URLs has an empty legacy redirect table, so its
         // redirect route renders nothing. Any other unseen route is a bug.

@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Per-viewer practice progress. The "đã làm" tick is a convenience only, so
  * every storage access is wrapped: private windows, blocked site data or a
@@ -17,11 +17,11 @@ const PREFIX = 'practice:';
  * @type {Record<string, string[]>}
  */
 const RENAMED_BASES = {
-  toantot: ['mathmate', 'mathmax'],
-  tintuong: ['algorithmally', 'algoatlas'],
-  lile: ['physicsfriend', 'physmax'],
-  hoahop: ['chemcoach', 'chemmax'],
-  sinhsoi: ['biobuddy', 'biomax'],
+  mtmath: ['mathmate', 'mathmax'],
+  mtinformatics: ['algorithmally', 'algoatlas'],
+  mtphysics: ['physicsfriend', 'physmax'],
+  mtchemistry: ['chemcoach', 'chemmax'],
+  mtbiology: ['biobuddy', 'biomax'],
 };
 
 /** @typedef {Pick<Storage, 'getItem' | 'setItem'> & Partial<Pick<Storage, 'removeItem'>>} SimpleStorage */

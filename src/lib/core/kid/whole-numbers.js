@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Natural numbers of any length as grades 3 and 4 meet them: the places
  * (hàng đơn vị, hàng chục, ... hàng trăm triệu) grouped in classes (lớp đơn

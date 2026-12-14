@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Vietnamese number writing for widgets, visuals and live readouts. The
  * decimal mark is always a comma (52,9, never 52.9). Written by hand rather

@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Generated drill skills for measuring lessons on any site: unit conversions
  * for mass, time and temperature. Every answer is a natural number so the

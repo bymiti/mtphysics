@@ -1,4 +1,4 @@
-<!-- Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
+<!-- Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again. -->
 <svelte:options namespace="svg" />
 
 <circle cx="20" cy="20" r="16" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />

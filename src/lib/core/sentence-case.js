@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Puts a name or phrase into the middle of a sentence: the first letter is
  * lowered (`Thiên địch` → `thiên địch`), unless the text starts with an

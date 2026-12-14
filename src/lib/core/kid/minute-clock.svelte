@@ -1,4 +1,4 @@
-<!-- Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
+<!-- Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again. -->
 <script>
   import { polar } from '#lib/core/visuals/svg-math.js';
   import { handAngles } from '#lib/units-engine/clock.js';

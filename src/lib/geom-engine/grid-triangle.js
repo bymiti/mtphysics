@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * A draggable triangle on a half-unit grid: vertices snap to the grid, never
  * go flat, and side lengths are compared through exact squared lengths, so

@@ -1,4 +1,4 @@
-<!-- Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again. -->
+<!-- Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again. -->
 <svelte:options namespace="svg" />
 
 <path d="M9 16l2-11 7 6h4l7-6 2 11z" fill="#fb923c" />

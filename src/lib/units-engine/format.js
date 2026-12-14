@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 // Vietnamese number writing is owned by core; this engine re-exports it.
 import { formatNumber } from '#lib/core/number-format.js';
 

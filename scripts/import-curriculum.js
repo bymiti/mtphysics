@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Turns curriculum manifests (subject → grades → chapters → lessons) into one
  * `lop-N.json` per grade plus `strands.json`, the ordered strand slugs that the

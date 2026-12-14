@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Grade 5 decimals the book's way, kept exact as digit strings and integers
  * scaled by a power of ten: the parts of '2,47', writing and reading a scaled

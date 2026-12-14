@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 import { describe, it, expect, vi } from 'vitest';
 import { grades, lessonPath, strands } from '#lib/curriculum/index.js';
 import { legacyRedirects } from '#lib/curriculum/legacy-redirects.js';

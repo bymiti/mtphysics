@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 import { describe, expect, it } from 'vitest';
 import { BANDS, KID_MAX_GRADE, bandOf } from './band.js';
 import { KID_MAX_GRADE as SCHEMA_KID_MAX } from './content-schema.js';

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Counts curriculum lessons that have no `content.vi.js` yet (stubs), per grade
  * and chapter. Subject-agnostic: it reads whatever `lop-N.json` files the site has.

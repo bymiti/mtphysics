@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Multiplication and division tables of grades 2 and 3: the book's sentences
  * and the option sets of their questions. `a × b` means "a taken b times", so

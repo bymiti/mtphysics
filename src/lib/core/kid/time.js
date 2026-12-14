@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Days, hours and months for grades 1 and 2: the days of the week in the order
  * the book counts them (thứ Hai first), the parts of a day as the book names

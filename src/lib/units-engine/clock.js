@@ -1,4 +1,4 @@
-// Synced from tiennm99/toantot by scripts/sync-core.sh. Do not edit it here; change it in toantot and sync again.
+// Synced from bymiti/mtmath by scripts/sync-core.sh. Do not edit it here; change it in mtmath and sync again.
 /**
  * Time on an analog clock, held as minutes since 0:00 (0 to 1439). Angles
  * are degrees clockwise from 12 o'clock, the SVG-friendly convention.
